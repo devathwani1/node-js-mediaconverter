@@ -1,0 +1,48 @@
+{
+    "name": "nodejs-media-converter",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type" : "module",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "packageManager": "pnpm@10.12.1",
+    "dependencies": {
+        "adm-zip": "^0.5.16",
+        "bmp-js": "^0.1.0",
+        "canvas": "^3.1.2",
+        "cors": "^2.8.5",
+        "express": "^5.1.0",
+        "imagetracerjs": "^1.2.6",
+        "multer": "^2.0.1",
+        "pdf-lib": "^1.17.1",
+        "pdf-poppler": "^0.2.1",
+        "pdf-to-img": "^4.5.0",
+        "pdf2docx": "^0.0.0",
+        "pdf2pic": "^3.2.0",
+        "pdfjs-dist": "^5.3.93",
+        "pdfjs-dist-for-node": "^1.0.892-rc.1",
+        "png-to-ico": "^2.1.8",
+        "pngjs": "^7.0.0",
+        "potrace": "^2.1.8",
+        "sharp": "^0.34.2"
+    },
+    "devDependencies": {
+        "@types/adm-zip": "^0.5.7",
+        "@types/bmp-js": "^0.1.2",
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.3",
+        "@types/multer": "^1.4.13",
+        "@types/node": "^24.0.1",
+        "@types/pdfjs-dist": "^2.10.377",
+        "@types/pngjs": "^6.0.5",
+        "@types/potrace": "^2.1.5",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.3"
+    }
+}
